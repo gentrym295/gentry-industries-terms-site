@@ -277,10 +277,10 @@ function TermsPage() {
           feasible.
         </p>
         <p>
-          Gentry Industries LLC is operated by a student founder with school,
-          nonprofit, and internship responsibilities, so update batches are
-          handled within a reasonable timeframe and are not emergency or 24/7
-          support.
+          Website Update Batches are handled within a reasonable business
+          timeframe based on the size, clarity, and complexity of the request.
+          Update batches are not emergency support, 24/7 support, or guaranteed
+          same-day service.
         </p>
         <p>A $20 update batch can include:</p>
         <SimpleList items={updateBatchIncludes} />
