@@ -99,6 +99,21 @@ h1 {
   font-weight: 700;
 }
 
+.content-section .download-link {
+  border: 1px solid var(--link);
+  border-radius: 6px;
+  display: inline-block;
+  padding: 10px 14px;
+  text-decoration: none;
+}
+
+.content-section .download-link:hover,
+.content-section .download-link:focus-visible {
+  background: rgba(36, 95, 77, 0.08);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 .site-footer {
   align-items: center;
   border-top: 1px solid var(--border);

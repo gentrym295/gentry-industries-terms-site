@@ -18,7 +18,6 @@ const maintenanceExclusions = [
   'Backend systems',
   'Databases',
   'Login systems',
-  'E-commerce',
   'Online ordering',
   'Booking systems',
   'Payment processing on the client website',
@@ -27,6 +26,8 @@ const maintenanceExclusions = [
   'Major redesigns',
   'Emergency support',
   'Unlimited support',
+  'Domain management',
+  'Third-party platform support',
 ]
 
 function navigate(path) {
@@ -138,8 +139,8 @@ function TermsPage() {
         <p>
           Gentry Industries creates and pitches a fully built static website
           preview before payment. Payment does not start a brand-new custom
-          website build from scratch. Payment purchases the already-created and
-          approved static website preview.
+          website build from scratch. Payment purchases the already-created,
+          approved static website codebase.
         </p>
         <p>
           If the client likes the website as-is, the client may buy it for $320
@@ -154,16 +155,18 @@ function TermsPage() {
         </p>
       </Section>
 
-      <Section title="$320 Website Purchase">
+      <Section title="What You Are Purchasing">
         <p>
-          The standard website purchase price is $320 upfront. The $320 payment
-          purchases the approved static website preview and includes deployment
-          of that approved website.
+          By purchasing a website from Gentry Industries LLC, the client is
+          purchasing the approved static website codebase. Hosting, deployment
+          assistance, and maintenance are separate conveniences or services and
+          do not change what is being purchased.
         </p>
         <p>
-          After payment, Gentry Industries will deploy the approved website
-          within 2 business days, assuming the client has provided any needed
-          domain, business, or launch information.
+          The standard website purchase price is $320 upfront. The client is
+          buying the approved website codebase, not permanent technical
+          support, permanent hosting, domain management, backend software, or
+          unlimited future service.
         </p>
         <p>
           Post-payment changes are not automatically included unless they are
@@ -172,34 +175,107 @@ function TermsPage() {
         </p>
       </Section>
 
+      <Section title="Free Hosting Through Netlify">
+        <p>
+          Gentry Industries LLC may host the website through Netlify or a
+          similar static hosting platform at no additional charge when
+          practical. This free hosting is not a lifetime guarantee and may be
+          ended or transferred at Gentry Industries LLC's discretion.
+        </p>
+        <p>
+          Free Netlify hosting is a convenience when practical. It is not the
+          actual item being sold, and it does not create a guarantee of
+          permanent hosting, free platform support, or continued account
+          management.
+        </p>
+      </Section>
+
+      <Section title="Code Transfer and Client Responsibility">
+        <p>
+          Gentry Industries LLC may transfer the website codebase to the client
+          at any time if continued free hosting is no longer practical, if
+          costs or platform limits change, if the business model changes, or if
+          Gentry Industries LLC decides to stop hosting the site for free.
+        </p>
+        <p>
+          Upon transfer of the codebase, the client is responsible for creating
+          or managing any needed GitHub account, Netlify account, domain
+          settings, future hosting, future updates, and troubleshooting unless a
+          separate written agreement is active.
+        </p>
+        <p>
+          If the codebase is transferred, the client still owns the paid
+          codebase, but Gentry Industries LLC is not responsible for teaching
+          the client web development, fixing self-edits, managing third-party
+          accounts, or providing future updates unless separately agreed in
+          writing.
+        </p>
+      </Section>
+
+      <Section title="Domain Responsibility">
+        <p>
+          The client is responsible for their domain name, domain registrar
+          account, renewal payments, DNS access, and any cooperation required to
+          connect the domain to the website. If the client does not provide the
+          access or information needed to connect the domain, Gentry Industries
+          LLC is not responsible for delays in launching the website on the
+          client's custom domain.
+        </p>
+        <p>
+          Gentry Industries LLC is not responsible for buying, renewing,
+          controlling, recovering, troubleshooting, or managing the client's
+          domain. If domain cooperation is delayed or unavailable, Gentry
+          Industries LLC may still deploy the website to a Netlify URL while
+          custom domain setup remains the client's responsibility.
+        </p>
+      </Section>
+
       <Section title="Optional Maintenance Plan">
         <p>
-          The optional maintenance plan is $25/month. Maintenance is not
-          required and is frontend-only.
+          The optional maintenance plan is $25/month and is separate from the
+          $320 website codebase purchase. Maintenance starts only if the client
+          chooses it.
         </p>
-        <p>Maintenance covers reasonable updates such as:</p>
+        <p>Maintenance covers reasonable frontend-only updates such as:</p>
         <SimpleList items={maintenanceIncludes} />
         <p>Maintenance does not include:</p>
         <SimpleList items={maintenanceExclusions} />
         <p>
-          Gentry Industries is operated by a student founder with school,
-          nonprofit, and internship responsibilities. Maintenance requests are
-          handled within a reasonable timeframe and are not 24/7 emergency
-          support.
+          If the client cancels maintenance, the client may request transfer of
+          the codebase and can make updates themselves or hire someone else.
+          Gentry Industries LLC is not responsible for teaching web development
+          or fixing self-edits unless separately agreed.
         </p>
       </Section>
 
-      <Section title="Hosting">
+      <Section title="What Is Not Included">
         <p>
-          Hosting may be provided through Netlify or similar static hosting
-          platforms. There is no lifetime hosting guarantee.
+          The website purchase does not include backend systems, databases,
+          online ordering, booking systems, payment systems, logins, dashboards,
+          advanced integrations, major redesigns, emergency support, unlimited
+          support, domain management, or third-party platform support.
         </p>
         <p>
-          Gentry Industries does not guarantee against third-party outages, DNS
-          issues, registrar issues, unusual traffic spikes, platform changes, or
-          hosting cost changes. If hosting needs materially change, Gentry
-          Industries may require a revised hosting arrangement, a separate
-          hosting fee, or transfer to client-controlled hosting.
+          Gentry Industries LLC does not guarantee against third-party outages,
+          DNS issues, registrar issues, unusual traffic spikes, platform
+          changes, hosting cost changes, or third-party account restrictions.
+        </p>
+      </Section>
+
+      <Section title="Transfer and Self-Update Guide">
+        <p>
+          Gentry Industries LLC provides a downloadable transfer and self-update
+          guide explaining GitHub, Netlify, domains, and what the client would
+          need to do if the codebase is transferred or self-managed.
+        </p>
+        <p>
+          <a
+            className="download-link"
+            href="/Website_Transfer_and_Self_Update_Guide.pdf"
+            download
+          >
+            Download the Website Transfer and Self-Update Guide
+          </a>
         </p>
       </Section>
 
