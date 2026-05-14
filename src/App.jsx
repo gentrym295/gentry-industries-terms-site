@@ -3,31 +3,57 @@ import './App.css'
 
 const email = 'gentrym295@gmail.com'
 
-const maintenanceIncludes = [
+const updateBatchIncludes = [
   'Text edits',
   'Photo swaps',
   'Business hour updates',
-  'Menu, service, or pricing information updates',
-  'Button and link updates',
+  'Menu updates',
+  'Service information updates',
+  'Button/link changes',
   'Social media link updates',
   'Simple announcements',
-  'Minor visual adjustments',
+  'Minor visual adjustments to the existing website',
 ]
 
-const maintenanceExclusions = [
+const updateBatchExclusions = [
+  'New pages unless separately agreed',
+  'Major redesigns',
+  'Backend systems',
+  'Databases',
+  'Login systems',
+  'Online ordering',
+  'E-commerce',
+  'Booking or scheduling systems',
+  'Payment systems',
+  'Custom dashboards or admin panels',
+  'Advanced integrations or automations',
+  'SEO campaigns',
+  'Emergency support',
+  'Unlimited revisions',
+  'Domain management',
+  'Third-party platform support',
+  'Fixing client-made code changes',
+  'Teaching the client web development',
+  'Rebuilding the site after someone else changes or breaks the code',
+]
+
+const notIncludedItems = [
   'Backend systems',
   'Databases',
   'Login systems',
   'Online ordering',
   'Booking systems',
-  'Payment processing on the client website',
-  'Dashboards or admin panels',
+  'Payment systems',
+  'Custom dashboards or admin panels',
   'Advanced integrations or automations',
   'Major redesigns',
   'Emergency support',
-  'Unlimited support',
+  'Unlimited support or unlimited revisions',
   'Domain management',
   'Third-party platform support',
+  'Fixing client-made code changes',
+  'Teaching the client web development',
+  'Rebuilding the site after someone else changes or breaks the code',
 ]
 
 function navigate(path) {
@@ -121,7 +147,7 @@ function TermsPage() {
   return (
     <Page
       title="Website Terms"
-      intro="These terms apply to website purchases, deployment, and optional maintenance services provided by Gentry Industries LLC."
+      intro="These terms apply to website purchases, deployment, and one-time website update batches provided by Gentry Industries LLC."
     >
       <Section title="Agreement to These Terms">
         <p>
@@ -159,8 +185,8 @@ function TermsPage() {
         <p>
           By purchasing a website from Gentry Industries LLC, the client is
           purchasing the approved static website codebase. Hosting, deployment
-          assistance, and maintenance are separate conveniences or services and
-          do not change what is being purchased.
+          assistance, and future update batches are separate conveniences or
+          services and do not change what is being purchased.
         </p>
         <p>
           The standard website purchase price is $320 upfront. The client is
@@ -170,8 +196,8 @@ function TermsPage() {
         </p>
         <p>
           Post-payment changes are not automatically included unless they are
-          minor corrections agreed by Gentry Industries or covered by the
-          optional maintenance plan.
+          minor corrections agreed by Gentry Industries or covered by a paid
+          Website Update Batch.
         </p>
       </Section>
 
@@ -230,31 +256,55 @@ function TermsPage() {
         </p>
       </Section>
 
-      <Section title="Optional Maintenance Plan">
+      <Section title="Website Update Batches">
         <p>
-          The optional maintenance plan is $25/month and is separate from the
-          $320 website codebase purchase. Maintenance starts only if the client
-          chooses it.
+          After the initial website purchase, clients may request future
+          changes through a $20 Website Update Batch. An update batch is one
+          grouped request for reasonable frontend-only changes to the existing
+          website.
         </p>
-        <p>Maintenance covers reasonable frontend-only updates such as:</p>
-        <SimpleList items={maintenanceIncludes} />
-        <p>Maintenance does not include:</p>
-        <SimpleList items={maintenanceExclusions} />
         <p>
-          If the client cancels maintenance, the client may request transfer of
-          the codebase and can make updates themselves or hire someone else.
-          Gentry Industries LLC is not responsible for teaching web development
-          or fixing self-edits unless separately agreed.
+          The $20 Website Update Batch is not a monthly plan, subscription,
+          emergency support service, or unlimited update service.
+        </p>
+        <p>
+          Update batches must be paid before update work begins unless Gentry
+          Industries LLC agrees otherwise in writing.
+        </p>
+        <p>
+          Gentry Industries LLC may refuse, delay, or separately quote requests
+          that are too large, unclear, outside scope, technically risky, or not
+          feasible.
+        </p>
+        <p>
+          Gentry Industries LLC is operated by a student founder with school,
+          nonprofit, and internship responsibilities, so update batches are
+          handled within a reasonable timeframe and are not emergency or 24/7
+          support.
+        </p>
+        <p>A $20 update batch can include:</p>
+        <SimpleList items={updateBatchIncludes} />
+        <p>A $20 update batch does not include:</p>
+        <SimpleList items={updateBatchExclusions} />
+        <p>
+          Requests that require new pages, major redesigns, backend systems,
+          databases, online ordering, booking systems, payment systems, domain
+          management, third-party platform support, advanced integrations, or
+          other work outside the standard frontend update scope may be declined
+          or quoted separately.
+        </p>
+        <p>
+          Gentry Industries LLC is not responsible for teaching the client web
+          development, fixing client-made code changes, or repairing issues
+          caused by third-party edits unless separately agreed in writing.
         </p>
       </Section>
 
       <Section title="What Is Not Included">
         <p>
-          The website purchase does not include backend systems, databases,
-          online ordering, booking systems, payment systems, logins, dashboards,
-          advanced integrations, major redesigns, emergency support, unlimited
-          support, domain management, or third-party platform support.
+          The website purchase and $20 Website Update Batch do not include:
         </p>
+        <SimpleList items={notIncludedItems} />
         <p>
           Gentry Industries LLC does not guarantee against third-party outages,
           DNS issues, registrar issues, unusual traffic spikes, platform
